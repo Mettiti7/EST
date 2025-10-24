@@ -1,0 +1,210 @@
+2025-09-22 19:48:56.708 basedatos::conectar Ok
+2025-09-22 19:48:56.708 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-09-22 19:48:56.708 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 0,10
+2025-09-22 19:48:57.473 basedatos::conectar Ok
+2025-09-22 19:48:57.473 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-09-22 19:48:57.474 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 0,10
+2025-09-22 19:48:57.924 basedatos::conectar Ok
+2025-09-22 19:48:57.925 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-09-22 19:48:57.925 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,10
+2025-09-22 19:48:58.707 basedatos::conectar Ok
+2025-09-22 19:48:58.707 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC) AS q
+2025-09-22 19:48:58.708 basedatos::ejecutarSQL SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC LIMIT 0,10
+2025-09-22 19:48:58.756 basedatos::ejecutarSQL SELECT * FROM clientes WHERE referencia = "ZA000002"
+2025-09-22 19:49:00.380 basedatos::conectar Ok
+2025-09-22 19:49:00.380 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC) AS q
+2025-09-22 19:49:00.381 basedatos::ejecutarSQL SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC LIMIT 0,10
+2025-09-22 19:49:00.381 basedatos::ejecutarSQL SELECT * FROM clientes WHERE referencia = "ZA000002"
+2025-09-22 19:49:00.902 basedatos::conectar Ok
+2025-09-22 19:49:00.903 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-09-22 19:49:00.903 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,10
+2025-09-22 19:49:01.762 basedatos::conectar Ok
+2025-09-22 19:49:01.762 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-09-22 19:49:01.763 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 0,10
+2025-09-22 19:49:02.947 basedatos::conectar Ok
+2025-09-22 19:49:02.947 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-09-22 19:49:02.948 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 0,10
+2025-09-22 19:49:04.529 basedatos::conectar Ok
+2025-09-22 19:49:04.529 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-09-22 19:49:04.529 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 0,10
+2025-09-22 19:49:05.154 basedatos::conectar Ok
+2025-09-22 19:49:05.154 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-09-22 19:49:05.155 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,10
+2025-09-22 19:49:05.665 basedatos::conectar Ok
+2025-09-22 19:49:05.665 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC) AS q
+2025-09-22 19:49:05.665 basedatos::ejecutarSQL SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC LIMIT 0,10
+2025-09-22 19:49:05.666 basedatos::ejecutarSQL SELECT * FROM clientes WHERE referencia = "ZA000002"
+2025-09-22 19:49:06.495 basedatos::conectar Ok
+2025-09-22 19:49:06.495 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-09-22 19:49:06.496 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,10
+2025-09-22 19:49:06.957 basedatos::conectar Ok
+2025-09-22 19:49:06.957 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-09-22 19:49:06.957 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 0,10
+2025-09-23 19:51:44.626 basedatos::conectar Ok
+2025-09-23 19:51:44.627 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-09-23 19:51:44.631 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,10
+2025-09-30 18:14:59.257 basedatos::conectar Ok
+2025-09-30 18:14:59.257 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-09-30 18:14:59.257 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 0,10
+2025-09-30 18:15:00.879 basedatos::conectar Ok
+2025-09-30 18:15:00.879 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-09-30 18:15:00.880 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 10,10
+2025-09-30 18:15:02.601 basedatos::conectar Ok
+2025-09-30 18:15:02.601 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC) AS q
+2025-09-30 18:15:02.601 basedatos::ejecutarSQL SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC LIMIT 0,10
+2025-09-30 18:15:02.645 basedatos::ejecutarSQL SELECT * FROM clientes WHERE referencia = "ZA000002"
+2025-09-30 18:15:04.866 basedatos::conectar Ok
+2025-09-30 18:15:04.866 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC) AS q
+2025-09-30 18:15:04.867 basedatos::ejecutarSQL SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC LIMIT 10,10
+2025-09-30 18:15:04.867 basedatos::ejecutarSQL SELECT * FROM clientes WHERE referencia = "ZA000002"
+2025-09-30 18:15:06.435 basedatos::conectar Ok
+2025-09-30 18:15:06.435 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC) AS q
+2025-09-30 18:15:06.435 basedatos::ejecutarSQL SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC LIMIT 20,10
+2025-09-30 18:15:06.436 basedatos::ejecutarSQL SELECT * FROM clientes WHERE referencia = "ZA000002"
+2025-09-30 18:15:08.442 basedatos::conectar Ok
+2025-09-30 18:15:08.442 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-09-30 18:15:08.443 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,10
+2025-09-30 18:15:12.722 basedatos::conectar Ok
+2025-09-30 18:15:12.722 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-09-30 18:15:12.723 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 10,10
+2025-09-30 18:15:13.289 basedatos::conectar Ok
+2025-09-30 18:15:13.289 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-09-30 18:15:13.289 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 20,10
+2025-09-30 18:19:29.747 basedatos::conectar Ok
+2025-09-30 18:19:29.747 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-09-30 18:19:29.747 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,10
+2025-09-30 18:19:33.590 basedatos::conectar Ok
+2025-09-30 18:19:33.590 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-09-30 18:19:33.591 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 0,10
+2025-09-30 18:19:34.289 basedatos::conectar Ok
+2025-09-30 18:19:34.289 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC) AS q
+2025-09-30 18:19:34.290 basedatos::ejecutarSQL SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC LIMIT 0,10
+2025-09-30 18:19:34.291 basedatos::ejecutarSQL SELECT * FROM clientes WHERE referencia = "ZA000002"
+2025-09-30 18:19:34.889 basedatos::conectar Ok
+2025-09-30 18:19:34.889 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-09-30 18:19:34.889 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,10
+2025-09-30 18:19:35.607 basedatos::conectar Ok
+2025-09-30 18:19:35.607 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-09-30 18:19:35.607 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 0,10
+2025-09-30 18:19:37.506 basedatos::conectar Ok
+2025-09-30 18:19:37.507 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-09-30 18:19:37.507 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 0,10
+2025-09-30 18:19:42.013 basedatos::conectar Ok
+2025-09-30 18:19:42.013 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-09-30 18:19:42.013 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 0,10
+2025-10-06 18:10:51.926 basedatos::conectar Ok
+2025-10-06 18:10:51.927 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:10:51.932 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-06 18:11:15.624 basedatos::conectar Ok
+2025-10-06 18:11:15.624 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:11:15.624 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-06 18:11:37.512 basedatos::conectar Ok
+2025-10-06 18:11:37.512 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:11:37.512 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-06 18:11:38.979 basedatos::conectar Ok
+2025-10-06 18:11:38.980 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:11:38.980 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-06 18:11:39.993 basedatos::conectar Ok
+2025-10-06 18:11:39.993 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:11:39.994 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-06 18:11:41.465 basedatos::conectar Ok
+2025-10-06 18:11:41.465 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:11:41.466 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 12,12
+2025-10-06 18:11:42.114 basedatos::conectar Ok
+2025-10-06 18:11:42.114 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:11:42.115 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 24,12
+2025-10-06 18:11:44.063 basedatos::conectar Ok
+2025-10-06 18:11:44.064 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:11:44.064 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 12,12
+2025-10-06 18:11:47.900 basedatos::conectar Ok
+2025-10-06 18:11:47.900 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:11:47.901 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-06 18:11:50.417 basedatos::conectar Ok
+2025-10-06 18:11:50.417 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:11:50.417 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 12,12
+2025-10-06 18:11:51.927 basedatos::conectar Ok
+2025-10-06 18:11:51.927 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:11:51.927 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-06 18:24:09.237 basedatos::conectar Ok
+2025-10-06 18:24:09.237 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:24:09.238 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,10
+2025-10-06 18:24:21.960 basedatos::conectar Ok
+2025-10-06 18:24:21.960 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:24:21.961 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,10
+2025-10-06 18:24:25.307 basedatos::conectar Ok
+2025-10-06 18:24:25.307 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC) AS q
+2025-10-06 18:24:25.307 basedatos::ejecutarSQL SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC LIMIT 0,10
+2025-10-06 18:24:25.393 basedatos::ejecutarSQL SELECT * FROM clientes WHERE referencia = "ZA000002"
+2025-10-06 18:24:45.099 basedatos::conectar Ok
+2025-10-06 18:24:45.099 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-10-06 18:24:45.100 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 0,10
+2025-10-06 18:25:23.588 basedatos::conectar Ok
+2025-10-06 18:25:23.588 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM clientes ORDER BY referencia ASC) AS q
+2025-10-06 18:25:23.589 basedatos::ejecutarSQL SELECT * FROM clientes ORDER BY referencia ASC LIMIT 0,10
+2025-10-06 18:25:24.317 basedatos::conectar Ok
+2025-10-06 18:25:24.317 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-06 18:25:24.318 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,10
+2025-10-06 18:25:24.995 basedatos::conectar Ok
+2025-10-06 18:25:24.995 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC) AS q
+2025-10-06 18:25:24.995 basedatos::ejecutarSQL SELECT * FROM pedidos  ORDER BY serie ASC, numero ASC LIMIT 0,10
+2025-10-06 18:25:24.996 basedatos::ejecutarSQL SELECT * FROM clientes WHERE referencia = "ZA000002"
+2025-10-07 18:24:20.388 basedatos::conectar Ok
+2025-10-07 18:24:20.389 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 18:24:20.393 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 18:24:40.500 basedatos::conectar Ok
+2025-10-07 18:24:40.500 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 18:24:40.501 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 12,12
+2025-10-07 18:24:42.993 basedatos::conectar Ok
+2025-10-07 18:24:42.993 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 18:24:42.994 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 24,12
+2025-10-07 18:24:44.145 basedatos::conectar Ok
+2025-10-07 18:24:44.145 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 18:24:44.146 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 18:24:45.733 basedatos::conectar Ok
+2025-10-07 18:24:45.733 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 18:24:45.733 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 12,12
+2025-10-07 18:24:48.966 basedatos::conectar Ok
+2025-10-07 18:24:48.966 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 18:24:48.966 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 18:25:11.647 basedatos::conectar Ok
+2025-10-07 18:25:11.647 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 18:25:11.647 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 18:25:21.540 basedatos::conectar Ok
+2025-10-07 18:25:21.540 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 18:25:21.540 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 18:25:23.420 basedatos::conectar Ok
+2025-10-07 18:25:23.420 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 18:25:23.420 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 18:25:25.572 basedatos::conectar Ok
+2025-10-07 18:25:25.572 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 18:25:25.572 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 18:39:45.622 basedatos::conectar Ok
+2025-10-07 18:39:45.622 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 18:39:45.623 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 19:31:41.249 basedatos::conectar Ok
+2025-10-07 19:31:41.249 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 19:31:41.250 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 19:31:43.475 basedatos::conectar Ok
+2025-10-07 19:31:43.475 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 19:31:43.476 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 19:31:44.153 basedatos::conectar Ok
+2025-10-07 19:31:44.153 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 19:31:44.153 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 19:31:44.621 basedatos::conectar Ok
+2025-10-07 19:31:44.621 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 19:31:44.622 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 19:31:44.817 basedatos::conectar Ok
+2025-10-07 19:31:44.817 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 19:31:44.817 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 19:31:45.014 basedatos::conectar Ok
+2025-10-07 19:31:45.014 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 19:31:45.015 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 19:31:45.195 basedatos::conectar Ok
+2025-10-07 19:31:45.195 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 19:31:45.195 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 19:31:45.545 basedatos::conectar Ok
+2025-10-07 19:31:45.545 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 19:31:45.546 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
+2025-10-07 19:32:01.889 basedatos::conectar Ok
+2025-10-07 19:32:01.890 basedatos::ejecutarSQL SELECT COUNT(*) AS total FROM (SELECT * FROM articulos ORDER BY referencia ASC) AS q
+2025-10-07 19:32:01.890 basedatos::ejecutarSQL SELECT * FROM articulos ORDER BY referencia ASC LIMIT 0,12
